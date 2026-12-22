@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+     background: linear-gradient(to right, #e0f7fa, #dbeafe, #e9d5ff);
+     color: #164e63;
+     
+}
+
+header{
+    background-color: white;
+    padding: 15px 35px;
+    
+    
+}
+
+header h2{
+    display: inline-block;
+    font-size: 27px;
+    color: #087e9b;
+   
+} 
+
+nav{
+    display: inline-block;
+    float: right;
+    margin-top: 8px;
+   
+}
+
+nav a{
+    display: inline-block;
+    text-decoration: none;
+    color: #164e63;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.home{
+    height: 550px;
+    background-image: linear-gradient(rgba(0, 35, 55, 0.5), rgba(0, 35, 55, 0.5)),
+    url("https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=1600");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.home-text{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 550px;
+    color: white;
+}
+.home-text h1 {
+    font-size: 55px;
+}
+
+.home-text h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.home-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.home-text a{
+    display: inline-block;
+    margin-top: 15px;
+    background: #0891b2;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, #0891b2, #6366f1);
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    
+}
+
+.about{
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.about h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.about img {
+    width: 45%;
+    height: 300px;
+    border-radius: 15px;
+    margin-right: 35px;
+    display: inline-block;
+}
+
+.about p {
+    display: inline-block;
+    font-size: 19px;
+    width: 45%;
+    padding-top: 35px;
+    text-align: left;
+    line-height: 32px;
+}
+
+.places{
+    text-align: center;
+    padding: 60px 5%;
+}
+.card-container{
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 29%;
+    background: white;
+    margin: 15px;
+    padding-bottom: 20px;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+}
+
+
+.card h2 {
+    margin: 15px;
+    color: #087e9b;
+}
+
+.card p {
+    padding: 0 15px;
+    line-height: 25px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #0891b2;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.experience{
+    text-align: center;
+    padding: 60px 5%;
+    background: linear-gradient(to right, #c7f0f5, #dbeafe);
+}
+
+.experience-box{
+    display: inline-block;
+    border-radius: 15px;
+    width: 22%;
+    background: white;
+    padding: 30px 15px;
+    margin: 10px;
+}
+
+.experience h1 {
+    padding: 35px;
+    font-size: 38px;
+}
+
+.experience-box h2{
+    margin-bottom: 15px;
+    color: #087e9b;
+}
+
+.seasons{
+    text-align: center;
+    padding: 60px 5%;
+    
+}
+
+.season{
+    display: inline-block;
+    border-radius: 15px;
+    width: 22%;
+    background:linear-gradient(135deg, #ffffff, #dbeafe);
+    padding: 35px 15px;
+    margin: 10px;
+}
+
+.season h2 {
+    padding: 15px;
+}
+.seasons h1{
+    padding: 35px;
+    font-size: 38px;
+}
+
+.gallery h1{
+    padding: 35px;
+    font-size: 38px;
+}
+.gallery {
+    padding: 60px 5%;
+    text-align: center;
+    background: linear-gradient(to right, #dbeafe, #e0f2fe);
+}
+
+
+.gallery-container img {
+     display: inline-block;
+    width: 290px;
+    height: 230px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.contact{
+    padding: 60px 20px;
+    text-align: center;
+}
+.contact h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+
+}
+
+.contact p{
+    font-size: 15px;
+    margin: 18px;
+}
+
+footer{
+    background: linear-gradient(to right,#164e63,#312e81);
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+.footer p{
+    margin-top: 12px;
+}
